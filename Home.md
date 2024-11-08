@@ -23,3 +23,8 @@ Here’s an outline of the project workflow:
 
 
 Each section in this wiki will guide you through the project setup, deployment steps, and code structure.
+
+
+
+Head over to the [Prerequisite section](https://github.com/Darkk-kami/Terra-Eks/wiki/2.-Prerequisites) to review the essential software installations, AWS CLI setup, and permissions required for this project. Following the prerequisites will help streamline the deployment process and minimize potential setup issues.
+
