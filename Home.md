@@ -1,10 +1,7 @@
-# Introduction
-Multi-Tier Application Infrastructure on AWS with Kubernetes
+# Technical Documentation: Cloud Infrastructure with Terraform & EKS
 
-A sample project that demonstrates Terraform, AWS, and Kubernetes by creating an automated, scalable infrastructure for a multi-tier application. The goal is to showcase end-to-end DevOps processes, including infrastructure provisioning, deployment, monitoring, and scaling, with industry-standard tools.
-
-# Project Overview
-In this project, Terraform is used to define, provision, and manage the AWS infrastructure. This infrastructure enables a Kubernetes cluster deployed using Amazon Elastic Kubernetes Service (EKS), which will host a containerized multi-tier application.
+## Project Overview
+This project uses Terraform and AWS to automate cloud infrastructure deployment. It creates a highly available and secure VPC, configures an EKS Cluster for Kubernetes apps, integrates S3 for log storage, and uses Lambda to process log files. The purpose is to give a practical example of cloud infrastructure automation, deployment, and monitoring.
 
 The project will address the following major areas:
 * Infrastructure as Code (IaC): Defining and managing AWS infrastructure with Terraform.
@@ -12,14 +9,16 @@ The project will address the following major areas:
 * CI/CD Pipelines automate deployment operations.
 * Monitoring and observability: Ensures application and infrastructure health.
 
-# Workflow
+## Workflow
 Here’s an outline of the project workflow:
 
 * Provision AWS Infrastructure: Use Terraform modules to create VPCs, subnets, EKS clusters, and supporting resources.
 * Deploy Application to Kubernetes: Deploy a sample multi-tier application to EKS.
-* Automate with CI/CD: Use a CI/CD pipeline to automate infrastructure and application deployment.
+* Automate with CI/CD: Use a Github Actions to automate infrastructure and application deployment.
 * Monitor & Observe: Use monitoring tools to ensure stability and performance.
 
+
+## Architecture Breakdown
 
 
 Each section in this wiki will guide you through the project setup, deployment steps, and code structure.
