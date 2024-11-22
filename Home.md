@@ -17,6 +17,8 @@ Here’s an outline of the project workflow:
 
 
 ## Architecture Breakdown
+![arch](https://github.com/user-attachments/assets/7e11603e-b327-4ee1-9711-635cf9296712)
+ 
 
 ## Services Configured Outside Terraform
 We configure these services independently of Terraform because they are foundational or immutable, ensuring constant operations and state management
